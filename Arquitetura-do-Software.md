@@ -1,6 +1,6 @@
 # Visão Geral
 
-O "DiabeticHealth" adota uma arquitetura em camadas, organizada para facilitar a modularidade e eficiência do sistema. Abaixo, o resumo das principais camadas e suas funções:
+O "DiabeticHealth" adota uma arquitetura em camadas, organizada para facilitar a modularidade e eficiência do sistema. Suas principais camadas e funções são:
 
 Camada de Visualização: Desenvolvida em React Native, esta camada lida com a interface gráfica, oferecendo interatividade e uma experiência responsiva ao usuário.
 
