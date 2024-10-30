@@ -2,13 +2,13 @@
 
 O "DiabeticHealth" adota uma arquitetura em camadas, organizada para facilitar a modularidade e eficiência do sistema. Suas principais camadas e funções são:
 
-Camada de Visualização: Desenvolvida em React Native, esta camada lida com a interface gráfica, oferecendo interatividade e uma experiência responsiva ao usuário.
+**Camada de Visualização**: Desenvolvida em React Native, esta camada lida com a interface gráfica, oferecendo interatividade e uma experiência responsiva ao usuário.
 
-Camada de Interação: Implementada em Django, serve de ponte entre o front-end e o back-end, com módulos para autenticação de usuário, gerenciamento nutricional e lembretes de medicamentos. O padrão Facade é aplicado no módulo de autenticação para simplificar o acesso, enquanto o Observer é usado nos lembretes para envio automático de notificações.
+**Camada de Interação**: Implementada em Django, serve de ponte entre o front-end e o back-end, com módulos para autenticação de usuário, gerenciamento nutricional e lembretes de medicamentos. O padrão Facade é aplicado no módulo de autenticação para simplificar o acesso, enquanto o Observer é usado nos lembretes para envio automático de notificações.
 
-Camada de Dados: Utiliza MongoDB para armazenamento dos registros de saúde e histórico médico, gerenciando as operações de dados diretamente, de forma segura e eficiente.
+**Camada de Dados**: Utiliza MongoDB para armazenamento dos registros de saúde e histórico médico, gerenciando as operações de dados diretamente, de forma segura e eficiente.
 
-Camada de Complementação: Integra o sistema a serviços externos, como APIs de localização e alimentos, e ao servidor de LLM por meio do Ollama, utilizando o padrão Facade para facilitar o acesso a esses serviços.
+**Camada de Complementação**: Integra o sistema a serviços externos, como APIs de localização e alimentos, e ao servidor de LLM por meio do Ollama, utilizando o padrão Facade para facilitar o acesso a esses serviços.
 
 Essa estrutura modular garante comunicação eficiente, manutenção simplificada e escalabilidade para futuras expansões do sistema.
 
