@@ -13,7 +13,7 @@ O "DiabeticHealth" adota uma arquitetura em camadas, organizada para facilitar a
 Essa estrutura modular garante comunicação eficiente, manutenção simplificada e escalabilidade para futuras expansões do sistema.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c71f4d59-03e0-4f94-8719-da1fe1ce2fd4" alt="arquitetura">
+  <img src="https://github.com/user-attachments/assets/766910b2-5988-4f4c-bb6a-55bdd9d44bbf" alt="arquitetura">
 </p>
 
 # Detalhamento dos Módulos
