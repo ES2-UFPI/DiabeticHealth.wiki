@@ -40,6 +40,20 @@ A camada de Complementação lida com a integração com serviços externos, tor
 
 O módulo de Integração com LLM, por sua vez, utiliza o framework Ollama para se comunicar com o servidor de Large Language Model, fornecendo respostas avançadas e personalizadas nas interações do chatbot. O padrão Facade também é empregado aqui para gerenciar a complexidade das chamadas ao servidor de LLM, garantindo uma interface simplificada para o restante do sistema. Isso permite que o chatbot interaja de maneira fluida e eficiente com os usuários, proporcionando uma experiência mais envolvente e enriquecida.
 
+# Diagrama de Implantação
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/75bba79b-ad39-4a0b-96cc-2af28a9492cd" alt="implantacao" width="700">
+</p>
+
+O diagrama de implantação do "DiabeticHealth" descreve a comunicação segura (via HTTPS) entre os principais componentes do sistema: cliente, servidor, banco de dados e APIs externas.
+
+O Cliente é o aplicativo móvel utilizado pelos usuários para acessar funcionalidades, como visualização de dados de saúde. Ele se comunica com o Servidor, que centraliza a lógica de negócios e processa as requisições do cliente, retornando dados e gerenciando operações.
+
+O Banco de Dados (MongoDB) armazena informações sensíveis dos usuários, como históricos médicos, sendo acessado pelo servidor de forma segura via HTTPS. As APIs Externas fornecem dados nutricionais e de localização, integrando-se ao servidor para complementar a experiência do usuário.
+
+Esse uso de HTTPS em todas as conexões garante a segurança dos dados em trânsito, tornando o sistema escalável e confiável.
+
 # Definição Tecnológica
 
 O projeto **DiabeticHealth** utilizará as seguintes tecnologias para implementação:
