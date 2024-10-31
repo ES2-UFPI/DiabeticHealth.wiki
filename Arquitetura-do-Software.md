@@ -40,6 +40,21 @@ A camada de Complementação lida com a integração com serviços externos, tor
 
 O módulo de Integração com LLM, por sua vez, utiliza o framework Ollama para se comunicar com o servidor de Large Language Model, fornecendo respostas avançadas e personalizadas nas interações do chatbot. O padrão Facade também é empregado aqui para gerenciar a complexidade das chamadas ao servidor de LLM, garantindo uma interface simplificada para o restante do sistema. Isso permite que o chatbot interaja de maneira fluida e eficiente com os usuários, proporcionando uma experiência mais envolvente e enriquecida.
 
+# Definição Tecnológica
 
-# Diagrama de Implementação
+O projeto **DiabeticHealth** utilizará as seguintes tecnologias para implementação:
 
+| Componente       | Tecnologia      | Linguagem   |
+|------------------|-----------------|-------------|
+| Cliente          | React Native    | JavaScript  |
+| Servidor (API)   | Django          | Python      |
+| Banco de Dados   | MongoDB         | NoSQL       |
+
+Além dessas tecnologias principais, serão utilizados outros serviços gratuitos para o desenvolvimento e a implantação do sistema:
+
+- **Visual Studio Code**: Editor de código-fonte principal para o desenvolvimento.
+- **Render**: Plataforma gratuita para a hospedagem do back-end (Django) e do banco de dados (MongoDB), adequada para ambientes de teste e produção de pequeno porte.
+- **Expo**: Plataforma que facilita o desenvolvimento e teste de aplicativos móveis com React Native.
+- **Ollama**: Framework para integração com o modelo de linguagem LLM (Large Language Model), utilizado no chatbot do aplicativo.
+
+Essas tecnologias foram escolhidas para proporcionar um ambiente de desenvolvimento acessível, escalável e eficiente, visando oferecer uma experiência robusta e responsiva para o usuário final.
