@@ -26,6 +26,7 @@ Para instalar o Ollama no windows, o arquivo executável disponível na [página
 
 ### Instação no Linux
 Para instalar o Ollama no Linux, abra o terminal de comandos e execute o código:
+
 `curl -fsSL https://ollama.com/install.sh | sh`
 Este código vai baixar um script shell para Linux e instalar o ollama.
 
@@ -33,9 +34,11 @@ Este código vai baixar um script shell para Linux e instalar o ollama.
 Para integrar o Ollama com outros projetos, é fornecida uma biblioteca para python, que pode ser acessada em projetos python das versões 3.8+.
 
 > Instalação
+
 `pip install ollama`
 
 > Uso
+
 `import ollama
 response = ollama.chat(model='llama3.1', messages=[
   {
