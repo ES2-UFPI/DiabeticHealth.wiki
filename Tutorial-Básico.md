@@ -27,7 +27,9 @@ Para instalar o Ollama no windows, o arquivo executável disponível na [página
 ### Instação no Linux
 Para instalar o Ollama no Linux, abra o terminal de comandos e execute o código:
 
-`curl -fsSL https://ollama.com/install.sh | sh`
+```sh
+curl -fsSL https://ollama.com/install.sh | sh
+```
 
 Este código vai baixar um script shell para Linux e instalar o ollama.
 
