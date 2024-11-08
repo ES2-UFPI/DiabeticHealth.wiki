@@ -6,7 +6,7 @@ React é uma biblioteca de JavaScript que auxilia a criação de interfaces e de
 
 ### Sobre o React Native 
 
-O React Native é uma extensão da biblioteca React que permite a implementação de aplicativos móveis utilizando a lógica e a organização básica por trás do React. O React Native possui um conjunto de componentes que se traduzem diretamente em componentes nativos do sistema operacional, como _View_, _Text_ e _Image_.
+O React Native é uma extensão da biblioteca React que permite a implementação de aplicativos móveis utilizando a lógica e a organização básica por trás do React. O React Native possui um conjunto de componentes que se traduzem diretamente em componentes nativos do sistema operacional, como `_View_`, `_Text_` e `_Image_`.
 Esses componentes são interpretados pelo sistema operacional e renderizados diretamente na interface nativa, sem a necessidade de um navegador ou WebView.
 
 ***
