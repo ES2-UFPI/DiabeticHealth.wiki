@@ -14,3 +14,7 @@ Entre as funcionalidades disponíveis estão:
 * Chatbot para conversas personalizadas
 * Lembretes personalizados
 * Experiência personalizada
+
+## Sumário
+* [Arquitetura do Software](https://github.com/ES2-UFPI/DiabeticHealth/wiki/Arquitetura-do-Software)
+* [Tutoriais](https://github.com/ES2-UFPI/DiabeticHealth/wiki/Tutorial-B%C3%A1sico)
