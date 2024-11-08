@@ -18,3 +18,29 @@ Esses componentes são interpretados pelo sistema operacional e renderizados dir
 # Ollama
 
 Ollama é um framework que permite a execução local de modelos de linguagem (LLMs). O Ollama, ao executar um modelo, permite também que possam ser feitas requisições à esse modelo de maneira remota, a partir de um API Rest de acesso à maquina na qual o modelo LLM está sendo executado. O framework oferece diversos modelos de linguagem treinados em diferentes conjuntos de texto e quantizados em diferentes quantidades, o que permite flexibilidade de uso para diferentes aplicações.
+
+## Primeiros Passos
+
+### Instalação no Windows
+Para instalar o Ollama no windows, o arquivo executável disponível na [página do Ollama](https://ollama.com/download/windows) deve ser baixado e instalado.
+
+### Instação no Linux
+Para instalar o Ollama no Linux, abra o terminal de comandos e execute o código:
+`curl -fsSL https://ollama.com/install.sh | sh`
+Este código vai baixar um script shell para Linux e instalar o ollama.
+
+### Biblioteca para python
+Para integrar o Ollama com outros projetos, é fornecida uma biblioteca para python, que pode ser acessada em projetos python das versões 3.8+.
+
+> Instalação
+`pip install ollama`
+
+> Uso
+`import ollama
+response = ollama.chat(model='llama3.1', messages=[
+  {
+    'role': 'user',
+    'content': 'Why is the sky blue?',
+  },
+])
+print(response['message']['content'])`
