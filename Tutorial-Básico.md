@@ -40,7 +40,8 @@ Para integrar o Ollama com outros projetos, é fornecida uma biblioteca para pyt
 
 > Uso
 
-```import ollama
+```python
+import ollama
 response = ollama.chat(model='llama3.1', messages=[
   {
     'role': 'user',
