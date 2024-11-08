@@ -38,7 +38,9 @@ Para integrar o Ollama com outros projetos, é fornecida uma biblioteca para pyt
 
 ### Instalação
 
-`pip install ollama`
+```sh
+pip install ollama
+```
 
 ### Uso
 
