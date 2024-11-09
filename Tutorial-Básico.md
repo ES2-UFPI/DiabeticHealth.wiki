@@ -204,3 +204,29 @@ response = ollama.chat(model='llama3.1', messages=[
 ])
 print(response['message']['content'])
 ```
+
+***
+# Outras Tecnologias
+## Geolocation API
+
+A Geolocation API é utilizada nos projetos React Native para obter a geolocalização do dispositivo.
+
+### Instalação de dependências necessárias
+
+```sh
+npm install react-native-geolocation-service --save
+```
+Para utilizar a API, devemos habilitar as permissões do app. Para isso, devemos alterar o arquivo em `android/src/main/AndroidManifest.xml`:
+
+```xml
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+```
+
+E então rodar `npx react-native run-android` para confirmar as alterações.
+
+### Adicionando a geocalização ao app React Native
+
+_ADICIONAR DPS_
+
+[FONTE](https://blog.logrocket.com/react-native-geolocation-complete-tutorial/)
