@@ -9,6 +9,115 @@ React é uma biblioteca de JavaScript que auxilia a criação de interfaces e de
 O React Native é uma extensão da biblioteca React que permite a implementação de aplicativos móveis utilizando a lógica e a organização básica por trás do React. O React Native possui um conjunto de componentes que se traduzem diretamente em componentes nativos do sistema operacional, como `View`, `Text` e `Image`.
 Esses componentes são interpretados pelo sistema operacional e renderizados diretamente na interface nativa, sem a necessidade de um navegador ou WebView.
 
+## Instalação
+
+### NodeJS e npm
+
+NodeJS é essencial para rodar os projetos React Native, assim como o npm para gerenciamento de pacotes node.
+
+### Windows
+
+```powershell
+# instala a fnm (Fast Node Manager, ou Gestor Rápido de Node)
+winget install Schniz.fnm
+
+# configurar o ambiente da fnm
+fnm env --use-on-cd | Out-String | Invoke-Expression
+
+# decarregar e instalar a Node.js
+fnm use --install-if-missing 22
+
+# verifica se a versão correta da Node.js está no ambiente
+node -v # deve imprimir `v22.11.0`
+
+# verifica se a versão correta da npm está no ambiente
+npm -v # deve imprimir `10.9.0`
+```
+### Linux
+
+```sh
+# instala a fnm (Fast Node Manager, ou Gestor Rápido de Node)
+curl -fsSL https://fnm.vercel.app/install | bash
+
+# ativar a fnm
+source ~/.bashrc
+
+# decarregar e instalar a Node.js
+fnm use --install-if-missing 22
+
+# verifica se a versão correta da Node.js está no ambiente
+node -v # deve imprimir `v22.11.0`
+
+# verifica se a versão correta da npm está no ambiente
+npm -v # deve imprimir `10.9.0`
+```
+##
+
+### React Native CLI
+
+Essencial para iniciar e gerenciar projetos React Native.
+
+```sh
+npm install -g react-native-cli
+```
+
+## Iniciando o Primeiro Projeto
+
+```sh
+npx react-native init MyNewApp
+```
+
+Este comando vai iniciar um projeto React Native novo em uma pasta chamada MyNewApp
+
+Para executar o projeto, rode o seguinte comando na pasta que foi criada:
+
+```sh
+npx react-native run-android
+```
+
+## Exemplo básico
+
+Neste exemplo básico, é dado um código em React Native que exibe uma mensagem e possui um botão que incrementa um contador.
+
+```js
+import React, { useState } from 'react'; // importa o React e o hook useState
+import { Text, View, Button, StyleSheet } from 'react-native'; // importa os elementos básicos do React Native
+
+// define o componente principal da aplicação
+export default function App() {
+
+  // usa o hook useState para criar um contador e uma função associada com o estado do contador
+  const [count, setCount] = useState(0);
+
+  // retonar o código "HTML" em formato JSX que será usado pela aplicação
+  return (
+    <View style={styles.container}>
+      <Text style={styles.title}>Hello World!</Text>
+      <Text>Contador: {count}</Text>
+      <Button title="Incrementar" onPress={() => setCount(count + 1)} />
+    </View>
+  );
+}
+
+// define estilos para os componentes usando StyleSheet.create do React Native
+const styles = StyleSheet.create({
+  // define o estilo do container
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    backgroundColor: '#fff',
+  },
+  // define o estilo do título
+  title: {
+    fontSize: 24,
+    fontWeight: 'bold',
+    marginBottom: 20,
+  },
+});
+
+```
+
 ***
 # Django
 ***
