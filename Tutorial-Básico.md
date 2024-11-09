@@ -142,6 +142,22 @@ curl -fsSL https://ollama.com/install.sh | sh
 
 Este código vai baixar um script shell para Linux e instalar o ollama.
 
+## Executar o Ollama
+
+Para executar o Ollama sem inicializar a aplicação desktop, é usado o seguinte comando:
+
+```sh
+ollama serve
+```
+
+Se quiser iniciar um modelo específico (o Llama3.1 8B por exemplo):
+
+```sh
+ollama run llama3.1:8b
+```
+
+Uma lista de modelos que podem ser rodados pelo ollama está disponível em: [modelos Ollama](https://ollama.com/library)
+
 ## Rest API
 O Ollama usa uma API Rest para rodar e gerenciar modelos.
 
@@ -149,8 +165,8 @@ O Ollama usa uma API Rest para rodar e gerenciar modelos.
 
 ```sh
 curl http://localhost:11434/api/generate -d '{
-  "model": "llama3.2",
-  "prompt":"Why is the sky blue?"
+  "model": "llama3.1",
+  "prompt":"Por quê o céu é azul?"
 }'
 ```
 
@@ -158,9 +174,9 @@ curl http://localhost:11434/api/generate -d '{
 
 ```sh
 curl http://localhost:11434/api/chat -d '{
-  "model": "llama3.2",
+  "model": "llama3.1",
   "messages": [
-    { "role": "user", "content": "why is the sky blue?" }
+    { "role": "user", "content": "Por quê o céu é azul?" }
   ]
 }'
 ```
