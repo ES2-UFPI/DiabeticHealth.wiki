@@ -230,3 +230,9 @@ E então rodar `npx react-native run-android` para confirmar as alterações.
 _ADICIONAR DPS_
 
 [FONTE](https://blog.logrocket.com/react-native-geolocation-complete-tutorial/)
+
+## FoodData Central API
+
+API para recuperar informações dos macronutrientes das comidas
+_ADICIONAR USO BASICO_
+[FONTE](https://fdc.nal.usda.gov/api-guide.html)
