@@ -120,7 +120,132 @@ const styles = StyleSheet.create({
 
 ***
 # Django
-***
+
+Django é um framework de desenvolvimento web de alto nível para Python, que facilita a criação de aplicações web robustas, escaláveis e seguras. Ele foi criado com o objetivo de simplificar o desenvolvimento de projetos complexos, tornando-o mais rápido e produtivo. Django segue o princípio do DRY (Don’t Repeat Yourself – "Não se Repita") e promove o uso de padrões de desenvolvimento, como o MVC (Model-View-Controller) ou, mais especificamente, uma variação chamada MTV (Model-Template-View).
+
+## Instalação
+Por ser um framework web Python, Django requer que o Python esteja instalado. Obtenha a versão mais recente do Python em https://www.python.org/downloads/ ou com o gerenciador de pacotes do seu sistema operacional. Python inclui um banco de dados leve chamado SQLite, não sendo necessário configurar um banco de dados no primeiro momento. Para verificar se o python está instalado, e a sua versão:
+
+``` bash
+python --version
+```
+
+Esta é a maneira recomendada de instalar o Django.
+
+  1.Instalar o pip. Se sua distribuição já tiver o pip instalado, talvez seja necessário atualizá-lo se ele estiver desatualizado. Se estiver desatualizado, a instalação não funcionará.
+
+  2.Utilizar o venv. Esta ferramenta fornece ambientes Python isolados, que são mais práticos do que instalar pacotes em todo o sistema. Ela também permite instalar pacotes sem privilégios de administrador
+
+  3.Após criar e ativar o ambiente virtual, digite na linha de comando:
+  ```bash
+  pip install django
+  ```
+
+  ## Criando um projeto
+  Navegue até o diretório onde você quer que fique armazenado o seu projeto django e execute a seguinte linha de código:
+
+  ```bash
+  django-admin startproject myproject
+  ```
+  Este comando irá criar um projeto chamado mysite no diretório atual.
+
+  A pasta do projeto criado terá a seguinte estrutura:
+  ```
+  myproject/
+    manage.py
+    myproject/
+        __init__.py
+        settings.py
+        urls.py
+        asgi.py
+        wsgi.py
+  ```
+  Os arquivos e pastas criados são:
+
+  manage.py: Um utilitário de linha de comando que permite que você interaja com este projeto Django de várias formas.
+
+  myproject/: Um diretório que é o pacote Python real para seu projeto.
+
+  myproject/__init__.py: Um arquivo vazio que informa ao Python que este diretório deve ser considerado um pacote Python.
+
+  myproject/settings.py: Configurações para este projeto Django.
+
+  myproject/urls.py: As declarações de URL para este projeto Django, um “índice” do seu site com Django.
+
+  myproject/asgi.py: Um entry-point para servidores web compatíveis com ASGI para atender ao seu projeto.
+
+  myproject/wsgi.py: Um entry-point para servidores web compatíveis com WSGI para atender ao seu projeto.
+
+  ## Aplicação x Projeto
+  
+  Em Django, temos o conceito de aplicação, que nada mais é do que uma aplicação web que executa uma funcionalidade específica, como uma aplicação que mostra a cotação do dólar no dia, uma aplicação que exibe o carrinho do usuário. Um projeto é um conjunto de aplicações e configurações de um website, o projeto pode possuir várias aplicações, e uma aplicação pode existir em diferentes projetos.
+
+  ## Exemplo Básico
+  
+  Para este exemplo, iremos criar uma página web que exige a mensagem "Hello World" na tela. Primeiramente devemos criar uma aplicação que irá executar esta funcionalidade, para isso, devemos navegar ao diretório em que está o arquivo manage.py e executar o seguinte comando:
+
+  ```bash
+  python manage.py startapp hello
+  ```
+
+  Este comando irá iniciar uma nova aplicação chamada hello, assim como um diretório da aplicação que será estruturado da seguinte maneira:
+  ```
+  hello/
+    __init__.py
+    admin.py
+    apps.py
+    migrations/
+        __init__.py
+    models.py
+    tests.py
+    views.py
+  ```
+
+Vamos agora escrever a primeira view(vizualização). Uma view contém as funções ou classes que processam as requisições e retornam as respostas para o usuário, seja uma página HTML ou uma resposta de API. É o responsável pela lógica de exibição dos dados. Abra o arquivo hello/views.py e coloque o seguinte código Python nele:
+
+```python
+from django.http import HttpResponse
+
+
+def index(request):
+    return HttpResponse("Hello world.")
+```
+
+Esta é a view mais básica possível no Django. Para acessá-la através do navegador, precisamos mapeá-la para uma URL, e para isso precisamos definir uma configuração de URL. Para definir um URLconf(configuração de URL) para a aplicação hello, crie um arquivo hello/urls.py com o seguinte conteúdo:
+
+```python
+from django.urls import path
+
+from . import views
+
+urlpatterns = [
+    path("", views.index, name="index"),
+]
+```
+
+O próximo passo é configurar o URLconf global no projeto mysite para incluir o URLconf definido em hello.urls. Para fazer isso, adicione uma importação para django.urls.include em mysite/urls.py e insira um include() na lista urlpatterns, assim teremos:
+
+```python
+from django.contrib import admin
+from django.urls import include, path
+
+urlpatterns = [
+    path("hello/", include("hello.urls")),
+    path("admin/", admin.site.urls),
+]
+```
+
+A função path() espera pelo menos dois argumentos: route e view. A função include() permite referenciar outros URLconfs.
+
+Agora que você conectou uma view de índice ao URLconf, verifique se está tudo funcionando corretamente com o seguinte comando:
+
+```bash
+python manage.py runserver
+```
+
+Acesse o servidor que irá aparecer no Terminal (http://localhost:8000/hello/) através do navegador e você deverá ver o texto “Hello World.”, que você definiu na view index.
+
+
 # MongoDB
 
 ***
