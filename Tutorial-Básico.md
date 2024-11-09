@@ -142,6 +142,31 @@ curl -fsSL https://ollama.com/install.sh | sh
 
 Este código vai baixar um script shell para Linux e instalar o ollama.
 
+## Rest API
+O Ollama usa uma API Rest para rodar e gerenciar modelos.
+
+### Gerando uma resposta
+
+```sh
+curl http://localhost:11434/api/generate -d '{
+  "model": "llama3.2",
+  "prompt":"Why is the sky blue?"
+}'
+```
+
+### Conversando com o modelo (Chat)
+
+```sh
+curl http://localhost:11434/api/chat -d '{
+  "model": "llama3.2",
+  "messages": [
+    { "role": "user", "content": "why is the sky blue?" }
+  ]
+}'
+```
+
+A documentação completa da API está disponível em: (link)[https://github.com/ollama/ollama/blob/main/docs/api.md]
+
 ## Biblioteca para python
 Para integrar o Ollama com outros projetos, é fornecida uma biblioteca para python, que pode ser acessada em projetos python das versões 3.8+.
 
