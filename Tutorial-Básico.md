@@ -122,7 +122,40 @@ const styles = StyleSheet.create({
 # Django
 ***
 # MongoDB
+### O que é mongoDB?
+O MongoDB é um sistema de banco de dados NoSQL orientado a documentos, conhecido por sua flexibilidade e escalabilidade. Ao invés de armazenar dados em tabelas e linhas como nos bancos de dados relacionais, ele usa documentos no formato JSON (JavaScript Object Notation) ou BSON (Binary JSON), permitindo uma estrutura de dados mais flexível e hierárquica. Cada documento pode conter diferentes tipos de dados, sendo adequado para lidar com grandes volumes de dados não estruturados ou semi-estruturados.
 
+Algumas características do MongoDB incluem:
+* Escalabilidade horizontal: permite a adição de novas máquinas para suportar maiores volumes de dados, distribuindo a carga entre vários servidores (sharding).
+* Alta disponibilidade: com o uso de réplicas (replica sets), o MongoDB garante a continuidade do serviço mesmo em caso de falhas de hardware.
+* Consultas avançadas: suporta consultas complexas, agregações e índices, o que possibilita operações avançadas de pesquisa.
+* Modelagem de dados flexível: por não seguir esquemas rígidos, permite que diferentes documentos em uma coleção tenham estruturas distintas, o que facilita a adaptação do banco conforme os requisitos mudam.
+### Instalação
+[Link de Instalação](https://www.mongodb.com/try/download/community)
+* Windows: o MongoDB fornece um instalador para Windows que pode ser baixado a partir da página de download do site oficial. Basta clicar no link de download e seguir as instruções na tela para instalar o MongoDB.
+* macOS: o MongoDB também fornece um instalador para macOS que pode ser baixado a partir da página de download do site oficial. Além disso, o MongoDB também pode ser instalado usando o gerenciador de pacotes Homebrew. Para instalar o MongoDB usando o Homebrew, basta abrir o terminal e executar o seguinte comando: brew install mongodb.
+* Linux: o MongoDB pode ser instalado em distribuições Linux usando o gerenciador de pacotes do sistema. Por exemplo, em sistemas baseados em Debian ou Ubuntu, você pode instalar o MongoDB executando o seguinte comando: sudo apt-get install mongodb. Em sistemas baseados em Red Hat ou CentOS, você pode instalar o MongoDB executando o seguinte comando: sudo yum install mongodb.
+***
+### Inicialização
+Para Inicializar o mongoDB deve ser executado o seguinte comando:
+`mongod`
+Este comando irá inicializar o servidor do mongoDB em segundo plano
+Enquanto ele estiver em execução, pode adicionar o parâmetro --logpath seguido do caminho de um arquivo de log. Por exemplo:
+`mongod --logpath /path/to/logfile.log`
+Conexão ao mongoDB
+Basta abrir o Terminal e executar o seguinte comando:
+
+`mongo`
+### Criando e usando uma base de dados
+Para criar uma base de dados basta utilizar o comando "use"
+
+`use mydatabase`
+
+Isso irá criar uma base de dados com nome "mydatabase"
+
+Para criar uma coleção deve-se usar o comando db.createCollection com o nome da coleção
+
+`db.createCollection("mycollection")`
 ***
 # Ollama
 
