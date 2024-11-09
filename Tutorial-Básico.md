@@ -135,7 +135,7 @@ Algumas características do MongoDB incluem:
 * Windows: o MongoDB fornece um instalador para Windows que pode ser baixado a partir da página de download do site oficial. Basta clicar no link de download e seguir as instruções na tela para instalar o MongoDB.
 * macOS: o MongoDB também fornece um instalador para macOS que pode ser baixado a partir da página de download do site oficial. Além disso, o MongoDB também pode ser instalado usando o gerenciador de pacotes Homebrew. Para instalar o MongoDB usando o Homebrew, basta abrir o terminal e executar o seguinte comando: brew install mongodb.
 * Linux: o MongoDB pode ser instalado em distribuições Linux usando o gerenciador de pacotes do sistema. Por exemplo, em sistemas baseados em Debian ou Ubuntu, você pode instalar o MongoDB executando o seguinte comando: sudo apt-get install mongodb. Em sistemas baseados em Red Hat ou CentOS, você pode instalar o MongoDB executando o seguinte comando: sudo yum install mongodb.
-***
+
 ### Inicialização
 Para Inicializar o mongoDB deve ser executado o seguinte comando:
 `mongod`
@@ -156,6 +156,31 @@ Isso irá criar uma base de dados com nome "mydatabase"
 Para criar uma coleção deve-se usar o comando db.createCollection com o nome da coleção
 
 `db.createCollection("mycollection")`
+
+### Lidando com documentos
+Para inserir um documento em uma coleção basta utilizar o comando db.collection.insertOne
+`db.mycollection.insertOne({
+   name: "John Smith",
+   age: 30,
+   occupation: "software developer"
+})`
+
+Para consultar documentos em uma coleção, você pode usar o comando db.collection.find, seguido de um filtro opcional.
+
+`db.mycollection.find({ age: { $gt: 25 } })`
+
+Esse comando irá retornar todos os documentos da coleção mycollection com a campo age maior que 25.
+
+Para atualizar um documento em uma coleção, você pode usar o comando db.collection.updateOne, seguido do filtro para encontrar o documento que você quer atualizar e das alterações que você quer fazer, exemplo:
+
+`db.mycollection.updateOne({ name: "John Smith" }, { $set: { occupation: "web developer" } })`
+
+Para excluir um documento em uma coleção, você pode usar o comando db.collection.deleteOne, seguido do filtro para encontrar o documento que você quer excluir. Esse comando irá excluir o primeiro documento que corresponder ao filtro especificado.
+
+`db.mycollection.deleteOne({ name: "John Smith" })`
+
+É possível excluir vários documentos de uma vez com o comando db.collection.deleteMany de maneira análoga ao deleteOne
+
 ***
 # Ollama
 
