@@ -165,7 +165,7 @@ curl http://localhost:11434/api/chat -d '{
 }'
 ```
 
-A documentação completa da API está disponível em: (link)[https://github.com/ollama/ollama/blob/main/docs/api.md]
+A documentação completa da API está disponível em: [documentação Rest API Ollama](https://github.com/ollama/ollama/blob/main/docs/api.md)
 
 ## Biblioteca para python
 Para integrar o Ollama com outros projetos, é fornecida uma biblioteca para python, que pode ser acessada em projetos python das versões 3.8+.
