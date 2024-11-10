@@ -150,6 +150,7 @@ Esta é a maneira recomendada de instalar o Django.
   Este comando irá criar um projeto chamado mysite no diretório atual.
 
   A pasta do projeto criado terá a seguinte estrutura:
+
   ```
   myproject/
     manage.py
@@ -160,21 +161,22 @@ Esta é a maneira recomendada de instalar o Django.
         asgi.py
         wsgi.py
   ```
+
   Os arquivos e pastas criados são:
 
-  manage.py: Um utilitário de linha de comando que permite que você interaja com este projeto Django de várias formas.
+  `manage.py`: Um utilitário de linha de comando que permite que você interaja com este projeto Django de várias formas.
 
-  myproject/: Um diretório que é o pacote Python real para seu projeto.
+  `myproject/`: Um diretório que é o pacote Python real para seu projeto.
 
-  myproject/__init__.py: Um arquivo vazio que informa ao Python que este diretório deve ser considerado um pacote Python.
+  `myproject/__init__.py`: Um arquivo vazio que informa ao Python que este diretório deve ser considerado um pacote Python.
 
-  myproject/settings.py: Configurações para este projeto Django.
+  `myproject/settings.py`: Configurações para este projeto Django.
 
-  myproject/urls.py: As declarações de URL para este projeto Django, um “índice” do seu site com Django.
+  `myproject/urls.py`: As declarações de URL para este projeto Django, um “índice” do seu site com Django.
 
-  myproject/asgi.py: Um entry-point para servidores web compatíveis com ASGI para atender ao seu projeto.
+  `myproject/asgi.py`: Um entry-point para servidores web compatíveis com ASGI para atender ao seu projeto.
 
-  myproject/wsgi.py: Um entry-point para servidores web compatíveis com WSGI para atender ao seu projeto.
+  `myproject/wsgi.py`: Um entry-point para servidores web compatíveis com WSGI para atender ao seu projeto.
 
   ## Aplicação x Projeto
   
@@ -263,46 +265,64 @@ Algumas características do MongoDB incluem:
 
 ### Inicialização
 Para Inicializar o mongoDB deve ser executado o seguinte comando:
-`mongod`
+```sh
+mongod
+```
 Este comando irá inicializar o servidor do mongoDB em segundo plano
 Enquanto ele estiver em execução, pode adicionar o parâmetro --logpath seguido do caminho de um arquivo de log. Por exemplo:
-`mongod --logpath /path/to/logfile.log`
+```sh
+mongod --logpath /path/to/logfile.log
+```
 Conexão ao mongoDB
 Basta abrir o Terminal e executar o seguinte comando:
 
-`mongo`
+```sh
+mongo
+```
 ### Criando e usando uma base de dados
 Para criar uma base de dados basta utilizar o comando "use"
 
-`use mydatabase`
+```sh
+use mydatabase
+```
 
 Isso irá criar uma base de dados com nome "mydatabase"
 
 Para criar uma coleção deve-se usar o comando db.createCollection com o nome da coleção
 
-`db.createCollection("mycollection")`
+```sh
+db.createCollection("mycollection")
+```
 
 ### Lidando com documentos
 Para inserir um documento em uma coleção basta utilizar o comando db.collection.insertOne
-`db.mycollection.insertOne({
+```python
+db.mycollection.insertOne({
    name: "John Smith",
    age: 30,
    occupation: "software developer"
-})`
+})
+```
 
 Para consultar documentos em uma coleção, você pode usar o comando db.collection.find, seguido de um filtro opcional.
 
-`db.mycollection.find({ age: { $gt: 25 } })`
+```python
+db.mycollection.find({ age: { $gt: 25 } })
+```
 
 Esse comando irá retornar todos os documentos da coleção mycollection com a campo age maior que 25.
 
 Para atualizar um documento em uma coleção, você pode usar o comando db.collection.updateOne, seguido do filtro para encontrar o documento que você quer atualizar e das alterações que você quer fazer, exemplo:
 
-`db.mycollection.updateOne({ name: "John Smith" }, { $set: { occupation: "web developer" } })`
+```python
+db.mycollection.updateOne({ name: "John Smith" }, { $set: { occupation: "web developer" } })
+```
 
 Para excluir um documento em uma coleção, você pode usar o comando db.collection.deleteOne, seguido do filtro para encontrar o documento que você quer excluir. Esse comando irá excluir o primeiro documento que corresponder ao filtro especificado.
 
-`db.mycollection.deleteOne({ name: "John Smith" })`
+```python
+db.mycollection.deleteOne({ name: "John Smith" })
+```
 
 É possível excluir vários documentos de uma vez com o comando db.collection.deleteMany de maneira análoga ao deleteOne
 
