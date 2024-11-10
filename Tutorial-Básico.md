@@ -437,5 +437,26 @@ _ADICIONAR DPS_
 ## FoodData Central API
 
 API para recuperar informações dos macronutrientes das comidas
-_ADICIONAR USO BASICO_
-[FONTE](https://fdc.nal.usda.gov/api-guide.html)
+
+A API disponibiliza dois endpoints: o endpoint Food Search (Pesquisa de alimentos), que apresenta os alimentos que correspondem aos critérios de pesquisa pretendidos, e o endpoint Food Details (Detalhes dos alimentos), que apresenta detalhes sobre um determinado alimento. 
+
+### Uso básico
+
+| URL             | Verb        | Purpose                                               |
+|-----------------|-------------|-------------------------------------------------------|
+| /food/{fdcId}   | GET         | Consulta detalhes de um item alimentar pelo ID FDC           |
+| /foods          | GET \| POST | Consulta detalhes de múltiplos itens alimentares usando IDs FDC de entrada |
+| /foods/list     | GET \| POST | Devolve uma lista de alimentos por páginas, no formato 'abreviado' |
+| /foods/search   | GET \| POST | Devolve uma lista de alimentos que correspondem às palavras-chave de pesquisa |
+
+### Exemplos
+```sh
+curl https://api.nal.usda.gov/fdc/v1/food/372189?api_key=DEMO_KEY
+```
+O número (372189) no exemplo acima deve ser um ID FoodData Central válido.
+```sh
+curl https://api.nal.usda.gov/fdc/v1/foods/list?api_key=DEMO_KEY
+```
+```sh
+curl https://api.nal.usda.gov/fdc/v1/foods/search?api_key=DEMO_KEY&query=Cheddar%20Cheese
+```
