@@ -430,9 +430,114 @@ E então rodar `npx react-native run-android` para confirmar as alterações.
 
 ### Adicionando a geocalização ao app React Native
 
-_ADICIONAR DPS_
+Abaixo um exemplo de um app básico com dois botôes: um que mostra a geolocalização do dispositivo e outro que é capaz de enviar a geolocalização para outro serviço.
 
-[FONTE](https://blog.logrocket.com/react-native-geolocation-complete-tutorial/)
+```javascript
+import React, {useState, useEffect} from 'react';
+import {StyleSheet, View, Text,
+  Button, PermissionsAndroid, Linking,
+} from 'react-native';
+
+import Geolocation from 'react-native-geolocation-service';
+
+// Função para solicitar permissão de localização ao usuário
+const requestLocationPermission = async () => {
+  try {
+    // Solicita a permissão de localização com uma mensagem personalizada
+    const granted = await PermissionsAndroid.request(
+      PermissionsAndroid.PERMISSIONS.ACCESS_FINE_LOCATION,
+      {
+        title: 'Geolocation Permission', // Título da solicitação de permissão
+        message: 'Can we access your location?', // Mensagem para o usuário
+        buttonNeutral: 'Ask Me Later', // Botão para decidir depois
+        buttonNegative: 'Cancel',
+        buttonPositive: 'OK',
+      },
+    );
+    console.log('granted', granted); // Loga o status da permissão
+
+    if (granted === 'granted') {
+      console.log('You can use Geolocation');
+      return true; // Retorna true indicando sucesso na permissão
+    } else {
+      console.log('You cannot use Geolocation');
+      return false; // Retorna false indicando falha na permissão
+    }
+  } catch (err) {
+    return false; // Em caso de erro, retorna false
+  }
+};
+
+// Componente principal do app
+const App = () => {
+  // Define um estado para armazenar a localização atual
+  const [location, setLocation] = useState(false);
+
+  // Função para verificar a permissão e, se permitido, obter a localização
+  const getLocation = () => {
+    const result = requestLocationPermission();
+    result.then(res => { // Após a verificação, prossegue com a resposta
+      console.log('res is:', res);
+      if (res) { // Se a permissão for concedida
+        Geolocation.getCurrentPosition(
+          position => {
+            console.log(position);
+            setLocation(position); // Atualiza o estado com a localização atual
+          },
+          error => {
+            // Trata erros no acesso à localização
+            console.log(error.code, error.message);
+            setLocation(false);
+          },
+          {enableHighAccuracy: true, timeout: 15000, maximumAge: 10000}, // Configurações de precisão e timeout
+        );
+      }
+    });
+    console.log(location); // Loga o estado de localização atualizado
+  };
+
+  // Função para abrir o Twitter e enviar a localização
+  const sendLocation = () => {
+    try {
+      if (location) {// Se a localização estiver disponível
+        const tweet = `latitude is ${location.coords.latitude} and longitude is ${location.coords.longitude}`;
+        const url = `https://twitter.com/intent/tweet?text=${tweet}`;
+        Linking.openURL(url); // Abre o link de tweet no Twitter
+      }
+    } catch (error) {
+      console.log(error);
+    }
+  };
+  return (
+    <View style={styles.container}>
+      <Text>Welcome!</Text>
+      <View
+        style={{marginTop: 10, padding: 10, borderRadius: 10, width: '40%'}}>
+        <Button title="Get Location" onPress={getLocation} />
+      </View>
+      <Text>Latitude: {location ? location.coords.latitude : null}</Text>
+      <Text>Longitude: {location ? location.coords.longitude : null}</Text>
+      <View
+        style={{marginTop: 10, padding: 10, borderRadius: 10, width: '40%'}}>
+        <Button title="Send Location" onPress={sendLocation} />
+      </View>
+    </View>
+  );
+};
+
+// Estilos para o componente
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#fff',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+});
+export default App;
+```
+
+[Tutorial detalhado](https://blog.logrocket.com/react-native-geolocation-complete-tutorial/)
 
 ## FoodData Central API
 
