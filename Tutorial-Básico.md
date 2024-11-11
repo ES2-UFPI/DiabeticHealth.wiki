@@ -327,6 +327,23 @@ Neste exemplo mostraremos como configurar um back-end com Django REST Framework 
    python manage.py makemigrations
    python manage.py migrate
    ```
+### Configurando ALLOWED_HOSTS
+
+O Django utiliza a configuração `ALLOWED_HOSTS` para proteger sua aplicação contra ataques de *Host Header Injection*, que podem ocorrer se o servidor aceitar solicitações de qualquer domínio. 
+
+A configuração `ALLOWED_HOSTS` define uma lista de domínios ou endereços IP que têm permissão para acessar a aplicação Django.
+
+1. No arquivo `myproject/settings.py`, localize a configuração `ALLOWED_HOSTS` e atualize-a para incluir os seguintes valores:
+
+   ```python
+   ALLOWED_HOSTS = ['127.0.0.1', 'localhost', '10.0.2.2']
+   ```
+
+2. **Explicação dos valores adicionados**:
+
+   - **`127.0.0.1` e `localhost`**: Permitem que o Django responda a solicitações feitas do próprio computador local.
+   - **`10.0.2.2`**: Esse endereço IP é usado para comunicação entre o emulador Android e o servidor de desenvolvimento Django. Como o emulador Android executa em uma máquina virtual, ele usa `10.0.2.2` para se conectar ao host (seu computador) quando o Django está em execução.
+
 
 ### Criando a API para o Modelo de Usuário
 
