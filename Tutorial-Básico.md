@@ -273,7 +273,7 @@ Neste exemplo mostraremos como configurar um back-end com Django REST Framework 
      env\Scripts\activate
      ```
 
-### 1.2. Instalando Django e Django REST Framework
+### Instalando Django e Django REST Framework
 
 1. Instale o Django e o Django REST Framework:
 
@@ -296,7 +296,7 @@ Neste exemplo mostraremos como configurar um back-end com Django REST Framework 
    django-admin startapp users
    ```
 
-### 1.4. Configurando o Projeto Django
+### Configurando o Projeto Django
 
 1. No arquivo `myproject/settings.py`, adicione `rest_framework` e a aplicação `users` à lista de aplicativos instalados:
 
@@ -328,7 +328,7 @@ Neste exemplo mostraremos como configurar um back-end com Django REST Framework 
    python manage.py migrate
    ```
 
-### 1.5. Criando a API para o Modelo de Usuário
+### Criando a API para o Modelo de Usuário
 
 1. Crie um serializer para o modelo `User` em `users/serializers.py`:
 
@@ -381,7 +381,7 @@ Neste exemplo mostraremos como configurar um back-end com Django REST Framework 
    ]
    ```
 
-### 1.6. Iniciando o Servidor Django
+### Iniciando o Servidor Django
 
 Inicie o servidor Django para confirmar que a API está funcionando:
 
@@ -393,7 +393,7 @@ Agora, você poderá acessar a API em `http://127.0.0.1:8000/api/users/`.
 
 ---
 
-### 2.1. Criando o Projeto React Native
+### Criando o Projeto React Native
 
 1. Abra outro terminal e crie um novo projeto React Native:
 
@@ -408,7 +408,7 @@ Agora, você poderá acessar a API em `http://127.0.0.1:8000/api/users/`.
    npm install axios
    ```
 
-### 2.2. Criando o Arquivo `App.tsx` e Configurando o Frontend
+### Criando o Arquivo `App.tsx` e Configurando o Frontend
 
 1. Abra o arquivo `App.tsx` no editor de código e substitua o conteúdo pelo seguinte código, que inclui funcionalidades para listar, cadastrar e excluir usuários:
 
@@ -556,7 +556,7 @@ Agora, você poderá acessar a API em `http://127.0.0.1:8000/api/users/`.
    export default App;
    ```
 
-### 2.3. Testando o Aplicativo React Native
+### Testando o Aplicativo React Native
 
 1. No terminal, inicie o aplicativo no emulador ou no dispositivo físico:
 
