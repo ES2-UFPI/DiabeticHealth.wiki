@@ -270,7 +270,7 @@ Neste exemplo mostraremos como configurar um back-end com Django REST Framework 
    - No Windows:
 
      ```bash
-     env\Scripts\activate
+     .\myenv\Scripts\Activate
      ```
 
 ### Instalando Django e Django REST Framework
@@ -398,7 +398,7 @@ Agora, você poderá acessar a API em `http://127.0.0.1:8000/api/users/`.
 1. Abra outro terminal e crie um novo projeto React Native:
 
    ```bash
-   npx react-native init UserApp --template react-native-template-typescript
+   npx @react-native-community/cli@latest init UserApp
    cd UserApp
    ```
 
