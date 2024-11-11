@@ -408,7 +408,7 @@ Agora, você poderá acessar a API em `http://127.0.0.1:8000/api/users/`.
    npm install axios
    ```
 
-### Criando o Arquivo `App.tsx` e Configurando o Frontend
+### Criando o Arquivo `App.tsx` e Configurando o Front-end
 
 1. Abra o arquivo `App.tsx` no editor de código e substitua o conteúdo pelo seguinte código, que inclui funcionalidades para listar, cadastrar e excluir usuários:
 
