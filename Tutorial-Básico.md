@@ -247,9 +247,6 @@ python manage.py runserver
 
 Acesse o servidor que irá aparecer no Terminal (http://localhost:8000/hello/) através do navegador e você deverá ver o texto “Hello World.”, que você definiu na view index.
 
-## Comunicação com Servidor
-
-
 # MongoDB
 ### O que é mongoDB?
 O MongoDB é um sistema de banco de dados NoSQL orientado a documentos, conhecido por sua flexibilidade e escalabilidade. Ao invés de armazenar dados em tabelas e linhas como nos bancos de dados relacionais, ele usa documentos no formato JSON (JavaScript Object Notation) ou BSON (Binary JSON), permitindo uma estrutura de dados mais flexível e hierárquica. Cada documento pode conter diferentes tipos de dados, sendo adequado para lidar com grandes volumes de dados não estruturados ou semi-estruturados.
