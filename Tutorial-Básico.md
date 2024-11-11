@@ -247,6 +247,8 @@ python manage.py runserver
 
 Acesse o servidor que irá aparecer no Terminal (http://localhost:8000/hello/) através do navegador e você deverá ver o texto “Hello World.”, que você definiu na view index.
 
+## Comunicação com Servidor
+
 
 # MongoDB
 ### O que é mongoDB?
