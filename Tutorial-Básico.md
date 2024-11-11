@@ -247,6 +247,334 @@ python manage.py runserver
 
 Acesse o servidor que irá aparecer no Terminal (http://localhost:8000/hello/) através do navegador e você deverá ver o texto “Hello World.”, que você definiu na view index.
 
+## Exemplo de Comunicação com Servidor
+
+Neste exemplo mostraremos como configurar um back-end com Django REST Framework e um aplicativo front-end com React Native que se comunica com o servidor para realizar operações básicas de cadastro, listagem e exclusão de usuários.
+
+### 1.1. Criando e Configurando o Ambiente Virtual
+
+1. Abra um terminal e crie um ambiente virtual para isolar as dependências do projeto:
+
+   ```bash
+   python3 -m venv env
+   ```
+
+2. Ative o ambiente virtual:
+
+   - No Linux/macOS:
+
+     ```bash
+     source env/bin/activate
+     ```
+
+   - No Windows:
+
+     ```bash
+     env\Scripts\activate
+     ```
+
+### 1.2. Instalando Django e Django REST Framework
+
+1. Instale o Django e o Django REST Framework:
+
+   ```bash
+   pip install django djangorestframework
+   ```
+
+### 1.3. Criando o Projeto Django
+
+1. Crie o projeto Django chamado `myproject` e entre no diretório:
+
+   ```bash
+   django-admin startproject myproject
+   cd myproject
+   ```
+
+2. Crie uma aplicação chamada `users`:
+
+   ```bash
+   django-admin startapp users
+   ```
+
+### 1.4. Configurando o Projeto Django
+
+1. No arquivo `myproject/settings.py`, adicione `rest_framework` e a aplicação `users` à lista de aplicativos instalados:
+
+   ```python
+   INSTALLED_APPS = [
+       ...,
+       'rest_framework',
+       'users',
+   ]
+   ```
+
+2. Crie um modelo de usuário básico no arquivo `users/models.py`:
+
+   ```python
+   from django.db import models
+
+   class User(models.Model):
+       name = models.CharField(max_length=100)
+       email = models.EmailField(unique=True)
+
+       def __str__(self):
+           return self.name
+   ```
+
+3. Em seguida, faça as migrações para criar a tabela no banco de dados:
+
+   ```bash
+   python manage.py makemigrations
+   python manage.py migrate
+   ```
+
+### 1.5. Criando a API para o Modelo de Usuário
+
+1. Crie um serializer para o modelo `User` em `users/serializers.py`:
+
+   ```python
+   from rest_framework import serializers
+   from .models import User
+
+   class UserSerializer(serializers.ModelSerializer):
+       class Meta:
+           model = User
+           fields = ['id', 'name', 'email']
+   ```
+
+2. Crie uma ViewSet para expor as operações da API em `users/views.py`:
+
+   ```python
+   from rest_framework import viewsets
+   from .models import User
+   from .serializers import UserSerializer
+
+   class UserViewSet(viewsets.ModelViewSet):
+       queryset = User.objects.all()
+       serializer_class = UserSerializer
+   ```
+
+3. Configure as rotas para a API em `users/urls.py`:
+
+   ```python
+   from django.urls import path, include
+   from rest_framework.routers import DefaultRouter
+   from .views import UserViewSet
+
+   router = DefaultRouter()
+   router.register(r'users', UserViewSet)
+
+   urlpatterns = [
+       path('', include(router.urls)),
+   ]
+   ```
+
+4. Inclua as URLs da aplicação `users` no arquivo `myproject/urls.py`:
+
+   ```python
+   from django.contrib import admin
+   from django.urls import path, include
+
+   urlpatterns = [
+       path('admin/', admin.site.urls),
+       path('api/', include('users.urls')),
+   ]
+   ```
+
+### 1.6. Iniciando o Servidor Django
+
+Inicie o servidor Django para confirmar que a API está funcionando:
+
+```bash
+python manage.py runserver
+```
+
+Agora, você poderá acessar a API em `http://127.0.0.1:8000/api/users/`. 
+
+---
+
+### 2.1. Criando o Projeto React Native
+
+1. Abra outro terminal e crie um novo projeto React Native:
+
+   ```bash
+   npx react-native init UserApp --template react-native-template-typescript
+   cd UserApp
+   ```
+
+2. Instale o Axios para fazer requisições HTTP:
+
+   ```bash
+   npm install axios
+   ```
+
+### 2.2. Criando o Arquivo `App.tsx` e Configurando o Frontend
+
+1. Abra o arquivo `App.tsx` no editor de código e substitua o conteúdo pelo seguinte código, que inclui funcionalidades para listar, cadastrar e excluir usuários:
+
+   ```typescript
+   import React, { useState, useEffect } from 'react';
+   import { View, Text, TextInput, Button, FlatList, StyleSheet, TouchableOpacity, Alert } from 'react-native';
+   import axios from 'axios';
+
+   interface User {
+       id: number;
+       name: string;
+       email: string;
+   }
+
+   const App: React.FC = () => {
+       const [users, setUsers] = useState<User[]>([]);
+       const [name, setName] = useState('');
+       const [email, setEmail] = useState('');
+
+       // Função para buscar usuários da API
+       const fetchUsers = async () => {
+           try {
+               const response = await axios.get<User[]>('http://10.0.2.2:8000/api/users/?format=json');
+               setUsers(response.data);
+           } catch (error) {
+               console.error("Erro ao buscar usuários:", error);
+           }
+       };
+
+       // Função para criar um novo usuário
+       const createUser = async () => {
+           try {
+               await axios.post<User>('http://10.0.2.2:8000/api/users/?format=json', { name, email });
+               setName('');
+               setEmail('');
+               fetchUsers();  // Atualiza a lista
+           } catch (error) {
+               console.error("Erro ao criar usuário:", error);
+           }
+       };
+
+       // Função para excluir um usuário
+       const deleteUser = async (id: number) => {
+           try {
+               await axios.delete(`http://10.0.2.2:8000/api/users/${id}/`);
+               fetchUsers();  // Atualiza a lista
+           } catch (error) {
+               console.error("Erro ao excluir usuário:", error);
+           }
+       };
+
+       // Confirmação de exclusão
+       const confirmDelete = (id: number) => {
+           Alert.alert(
+               "Confirmar Exclusão",
+               "Você tem certeza que deseja excluir este usuário?",
+               [
+                   { text: "Cancelar", style: "cancel" },
+                   { text: "Excluir", onPress: () => deleteUser(id), style: "destructive" }
+               ]
+           );
+       };
+
+       useEffect(() => {
+           fetchUsers();  // Carrega os usuários na inicialização
+       }, []);
+
+       return (
+           <View style={styles.container}>
+               <Text style={styles.title}>Cadastro de Usuários</Text>
+               <TextInput
+                   style={styles.input}
+                   placeholder="Nome"
+                   value={name}
+                   onChangeText={setName}
+               />
+               <TextInput
+                   style={styles.input}
+                   placeholder="Email"
+                   value={email}
+                   onChangeText={setEmail}
+                   keyboardType="email-address"
+               />
+               <Button title="Cadastrar" onPress={createUser} />
+               <FlatList
+                   data={users}
+                   keyExtractor={(item) => item.id.toString()}
+                   renderItem={({ item }) => (
+                       <View style={styles.userContainer}>
+                           <Text style={styles.user}>{item.name} - {item.email}</Text>
+                           <TouchableOpacity onPress={() => confirmDelete(item.id)} style={styles.deleteButton}>
+                               <Text style={styles.deleteText}>Excluir</Text>
+                           </TouchableOpacity>
+                       </View>
+                   )}
+                   ListEmptyComponent={<Text style={styles.empty}>Nenhum usuário cadastrado.</Text>}
+               />
+           </View>
+       );
+   };
+
+   const styles = StyleSheet.create({
+       container: {
+           flex: 1,
+           padding: 20,
+           backgroundColor: '#fff',
+       },
+       title: {
+           fontSize: 20,
+           fontWeight: 'bold',
+           marginBottom: 20,
+       },
+       input: {
+           borderColor: '#ccc',
+           borderWidth: 1,
+           padding: 10,
+           marginBottom: 10,
+       },
+       userContainer: {
+           flexDirection: 'row',
+           justifyContent: 'space-between',
+           alignItems: 'center',
+           paddingVertical: 10,
+       },
+       user: {
+           fontSize: 16,
+       },
+       deleteButton: {
+           backgroundColor: 'red',
+           padding: 5,
+           borderRadius: 5,
+       },
+       deleteText: {
+           color: 'white',
+           fontSize: 12,
+       },
+       empty: {
+           textAlign: 'center',
+           fontSize: 16,
+           color: '#888',
+           marginTop: 20,
+       },
+   });
+
+   export default App;
+   ```
+
+### 2.3. Testando o Aplicativo React Native
+
+1. No terminal, inicie o aplicativo no emulador ou no dispositivo físico:
+
+   - Para Android:
+
+     ```bash
+     npx react-native run-android
+     ```
+
+   - Para iOS (em um Mac):
+
+     ```bash
+     npx react-native run-ios
+     ```
+
+2. Com o backend rodando e o aplicativo aberto, você poderá cadastrar, listar e excluir usuários diretamente no app. 
+
+
 # MongoDB
 ### O que é mongoDB?
 O MongoDB é um sistema de banco de dados NoSQL orientado a documentos, conhecido por sua flexibilidade e escalabilidade. Ao invés de armazenar dados em tabelas e linhas como nos bancos de dados relacionais, ele usa documentos no formato JSON (JavaScript Object Notation) ou BSON (Binary JSON), permitindo uma estrutura de dados mais flexível e hierárquica. Cada documento pode conter diferentes tipos de dados, sendo adequado para lidar com grandes volumes de dados não estruturados ou semi-estruturados.
