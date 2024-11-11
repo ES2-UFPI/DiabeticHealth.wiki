@@ -251,7 +251,7 @@ Acesse o servidor que irá aparecer no Terminal (http://localhost:8000/hello/) a
 
 Neste exemplo mostraremos como configurar um back-end com Django REST Framework e um aplicativo front-end com React Native que se comunica com o servidor para realizar operações básicas de cadastro, listagem e exclusão de usuários.
 
-### 1.1. Criando e Configurando o Ambiente Virtual
+### Criando e Configurando o Ambiente Virtual
 
 1. Abra um terminal e crie um ambiente virtual para isolar as dependências do projeto:
 
@@ -281,7 +281,7 @@ Neste exemplo mostraremos como configurar um back-end com Django REST Framework 
    pip install django djangorestframework
    ```
 
-### 1.3. Criando o Projeto Django
+### Criando o Projeto Django
 
 1. Crie o projeto Django chamado `myproject` e entre no diretório:
 
