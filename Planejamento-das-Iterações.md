@@ -4,8 +4,8 @@
 
 | Detalhe           | Informação         |
 |-------------------|--------------------|
-| Data de Início    | 13/11/2024         |
-| Data de Término   | 27/11/2024         |
+| Data de Início    | 14/11/2024         |
+| Data de Término   | 28/11/2024         |
 | Total de Pontos   | 29                 |
 | Duração           | 14 dias            |
 | Líder             | [Benjamim](https://github.com/ben-sabino)     |
