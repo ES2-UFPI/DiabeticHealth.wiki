@@ -26,3 +26,18 @@
 |                      | Criar tela de cada funcionalidade | [#11](https://github.com/ES2-UFPI/DiabeticHealth/issues/11) | 3 |
 | **Listagem de Alimentos**         | Criar lista de alimentos com macronutrientes   | [#12](https://github.com/ES2-UFPI/DiabeticHealth/issues/12)     | 2      |
 |                                   | Conectar com banco de dados nutricional        | [#4](https://github.com/ES2-UFPI/DiabeticHealth/issues/4)     | 3      |
+
+## Avaliação da Iteração
+
+### Avaliação da Equipe
+
+| **Integrante**  | **Atividades Desenvolvidas**                                 | **Pontuação** |
+|-----------------|---------------------------------------------------------------|---------------|
+| Benjamim de Pinho Sabino   | Gerenciou os integrantes da equipe, realizou a conexão com o banco de dados e implementou partes específicas da interface gráfica, como gráficos e mudança entre telas.      | 1          |
+| Caio Burton Alves Alencar Pereira  | Integrou os códigos dos integrantes e coletou dados para criar uma base de dados para alimentar o aplicativo. | 1          |
+| Paulo Henrique Rodrigues de Araújo   | Desenvolveu as telas e implementou as fórmulas para serem usadas nos cálculos do aplicativo. | 1          |
+| Guilberth de Sousa Bruno       | Implementou o backend para comunicação com uma API (que acabou não sendo usada) e trabalhou na construção do banco de dados.   | 1          |
+
+Observações:
+
+- Todos os membros contribuiram para o projeto segundo suas atribuições, estudando os conteúdos quando necessário e não houve dificuldades em fazer com que os membros trabalhassem. Não houve atribuição de tarefas que não fosse cumprida, apesar de não conseguirmos alcançar 100% o objetivo da interação (#3 e #5 pendentes).
