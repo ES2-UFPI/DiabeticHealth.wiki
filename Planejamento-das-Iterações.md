@@ -44,7 +44,7 @@ Observações:
 
 ## Sprint Review
 
-# Planejado
+### Planejado
 
 - Histórico de Glicemia: Criar gráfico para monitorar glicose, conectar ao banco e armazenar histórico de dados.
 - Cálculo de Dose de Insulina: Implementar cálculo ajustado com base nos níveis de glicose e peso do usuário.
@@ -52,7 +52,7 @@ Observações:
 - Interface Básica: Criar botões, menu e telas para interação com o usuário no aplicativo.
 - Listagem de Alimentos: Criar lista de alimentos com macronutrientes e conectá-la ao banco de dados nutricional.
 
-# Implementado
+### Implementado
 
 - Cálculo de Dose de Insulina
 - Cálculo de Macronutrientes
