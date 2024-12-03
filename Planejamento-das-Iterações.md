@@ -58,3 +58,18 @@ Observações:
 - Cálculo de Macronutrientes
 - Interface Básica
 - Listagem de Alimentos
+
+## Sprint Retrospective
+
+### Problemas
+
+- Pouco domínio das tecnologias utilizadas.
+- Dificuldade no uso da API do USDA inicialmente escolhida, resultando na decisão de não utilizá-la.
+- Necessidade de implementar a integração do back-end com a interface gráfica.
+
+### Ações
+
+- Expandir o conhecimento sobre as tecnologias envolvidas no projeto.
+- Corrigir os dados incorretos de alguns alimentos cadastrados no banco de dados.
+- Coletar os dados diretamente por meio da interface gráfica.
+- Finalizar as issues em aberto.
