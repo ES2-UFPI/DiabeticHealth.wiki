@@ -41,3 +41,20 @@
 Observações:
 
 - Todos os membros contribuiram para o projeto segundo suas atribuições, estudando os conteúdos quando necessário e não houve dificuldades em fazer com que os membros trabalhassem. Não houve atribuição de tarefas que não fosse cumprida, apesar de não conseguirmos alcançar 100% o objetivo da interação (#3 e #5 pendentes).
+
+## Sprint Review
+
+# Planejado
+
+- Histórico de Glicemia: Criar gráfico para monitorar glicose, conectar ao banco e armazenar histórico de dados.
+- Cálculo de Dose de Insulina: Implementar cálculo ajustado com base nos níveis de glicose e peso do usuário.
+- Cálculo de Macronutrientes: Conectar com API nutricional e criar banco de alimentos para consultas sobre macronutrientes.
+- Interface Básica: Criar botões, menu e telas para interação com o usuário no aplicativo.
+- Listagem de Alimentos: Criar lista de alimentos com macronutrientes e conectá-la ao banco de dados nutricional.
+
+# Implementado
+
+- Cálculo de Dose de Insulina
+- Cálculo de Macronutrientes
+- Interface Básica
+- Listagem de Alimentos
