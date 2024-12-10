@@ -73,3 +73,32 @@ Observações:
 - Corrigir os dados incorretos de alguns alimentos cadastrados no banco de dados.
 - Coletar os dados diretamente por meio da interface gráfica.
 - Finalizar as issues em aberto.
+
+# 2ª Iteração
+
+## Informações da Sprint
+
+| Detalhe           | Informação         |
+|-------------------|--------------------|
+| Data de Início    | 10/12/2024         |
+| Data de Término   | 24/12/2024         |
+| Total de Pontos   | ??                 |
+| Duração           | 14 dias            |
+| Líder             | [Paulo](https://github.com/PauloHenriqueRod)     |
+
+## História Planejada da Sprint
+
+| Backlog Item                      | Atividade                                     | Issues | Pontos | Conclusão |
+|-----------------------------------|-----------------------------------------------|--------|--------|----------|
+| **Histórico de Glicemia**         | Criar gráfico para monitorar níveis de glicose ao longo do tempo | [#1](https://github.com/ES2-UFPI/DiabeticHealth/issues/1)     | 2      | ✅ |
+|                                   | Conectar com  o banco de dados | [#2](https://github.com/ES2-UFPI/DiabeticHealth/issues/2) | 2 | ✅ |
+|                                   | Coletar dados a partir da interface gráfica | [#3](https://github.com/ES2-UFPI/DiabeticHealth/issues/3) | 2 | ❌ |
+|                                   | Armazenar histórico   | [#5](https://github.com/ES2-UFPI/DiabeticHealth/issues/5)     | 2      | ❌ |
+| **Cálculo de Dose de Insulina**   | Implementar cálculo ajustado para insulina     | [#6](https://github.com/ES2-UFPI/DiabeticHealth/issues/6)    | 2      | ✅ |
+| **Cálculo de macronutrientes**      | Implementar conexão com a API de dados nutricionais | [#7](https://github.com/ES2-UFPI/DiabeticHealth/issues/7)   | 3      | ✅ |
+|                                   | Implementar base de dados de alimentos válidos para consulta        | [#8](https://github.com/ES2-UFPI/DiabeticHealth/issues/8)    | 4      | ✅ |
+| **Interface Básica** | Criar botões para cada funcionalidade | [#9](https://github.com/ES2-UFPI/DiabeticHealth/issues/9) | 1 | ✅ |
+|                      | Criar menu | [#10](https://github.com/ES2-UFPI/DiabeticHealth/issues/10) | 3 | ✅ |
+|                      | Criar tela de cada funcionalidade | [#11](https://github.com/ES2-UFPI/DiabeticHealth/issues/11) | 3 | ✅ |
+| **Listagem de Alimentos**         | Criar lista de alimentos com macronutrientes   | [#12](https://github.com/ES2-UFPI/DiabeticHealth/issues/12)     | 2      | ✅ |
+|                                   | Conectar com banco de dados nutricional        | [#4](https://github.com/ES2-UFPI/DiabeticHealth/issues/4)     | 3      | ✅ |
