@@ -90,14 +90,14 @@ Observações:
 
 | Backlog Item                      | Atividade                                     | Issues | Pontos | Conclusão |
 |-----------------------------------|-----------------------------------------------|--------|--------|----------|
-| **Histórico de Glicemia**         | Coletar dados a partir da interface gráfica | [#](https://github.com/ES2-UFPI/DiabeticHealth/issues/3) | 1 |          |
-|                                   | Armazenar histórico   | [#](https://github.com/ES2-UFPI/DiabeticHealth/issues/5) | 1 |          |
-| **Alarmes**                     | Criar sistema de cadastro de lembretes        | [#](https://github.com/ES2-UFPI/DiabeticHealth/issues/27) | 2 |          |
-|                                   | Implementar notificações de lembretes para medicamentos | [#](https://github.com/ES2-UFPI/DiabeticHealth/issues/28) | 3 |          |
-|                                   | Implementar notificações de lembretes para medir glicemia | [#](https://github.com/ES2-UFPI/DiabeticHealth/issues/29) | 3 |          |
-| **Registro de Pressão**           | Criar tela para registro de pressão arterial | [#](https://github.com/ES2-UFPI/DiabeticHealth/issues/30) | 2 |          |
-|                                   | Validar e salvar dados de pressão arterial no banco | [#](https://github.com/ES2-UFPI/DiabeticHealth/issues/31) | 2 |          |
-| **Histórico Médico**              | Criar funcionalidade para salvar histórico médico | [#](https://github.com/ES2-UFPI/DiabeticHealth/issues/32) | 2 |          |
-|                                   | Acesso a exames armazenados        | [#](https://github.com/ES2-UFPI/DiabeticHealth/issues/33) | 1 |          |
-| **Login**                         | Criar tela de login                           | [#](https://github.com/ES2-UFPI/DiabeticHealth/issues/34) | 2 |          |
-|                                   | Implementar autenticação segura               | [#](https://github.com/ES2-UFPI/DiabeticHealth/issues/35) | 3 |          |
+| **Histórico de Glicemia**         | Coletar dados a partir da interface gráfica | [#3](https://github.com/ES2-UFPI/DiabeticHealth/issues/3) | 1 |          |
+|                                   | Armazenar histórico   | [#5](https://github.com/ES2-UFPI/DiabeticHealth/issues/5) | 1 |          |
+| **Alarmes**                     | Criar sistema de cadastro de lembretes        | [#27](https://github.com/ES2-UFPI/DiabeticHealth/issues/27) | 2 |          |
+|                                   | Implementar notificações de lembretes para medicamentos | [#28](https://github.com/ES2-UFPI/DiabeticHealth/issues/28) | 3 |          |
+|                                   | Implementar notificações de lembretes para medir glicemia | [#29](https://github.com/ES2-UFPI/DiabeticHealth/issues/29) | 3 |          |
+| **Registro de Pressão**           | Criar tela para registro de pressão arterial | [#30](https://github.com/ES2-UFPI/DiabeticHealth/issues/30) | 2 |          |
+|                                   | Validar e salvar dados de pressão arterial no banco | [#31](https://github.com/ES2-UFPI/DiabeticHealth/issues/31) | 2 |          |
+| **Histórico Médico**              | Criar funcionalidade para salvar histórico médico | [#32](https://github.com/ES2-UFPI/DiabeticHealth/issues/32) | 2 |          |
+|                                   | Acesso a exames armazenados        | [#33](https://github.com/ES2-UFPI/DiabeticHealth/issues/33) | 1 |          |
+| **Login**                         | Criar tela de login                           | [#34](https://github.com/ES2-UFPI/DiabeticHealth/issues/34) | 2 |          |
+|                                   | Implementar autenticação segura               | [#35](https://github.com/ES2-UFPI/DiabeticHealth/issues/35) | 3 |          |
