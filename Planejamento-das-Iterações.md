@@ -90,14 +90,63 @@ Observações:
 
 | Backlog Item                      | Atividade                                     | Issues | Pontos | Conclusão |
 |-----------------------------------|-----------------------------------------------|--------|--------|----------|
-| **Histórico de Glicemia**         | Coletar dados a partir da interface gráfica | [#3](https://github.com/ES2-UFPI/DiabeticHealth/issues/3) | 1 |          |
-|                                   | Armazenar histórico   | [#5](https://github.com/ES2-UFPI/DiabeticHealth/issues/5) | 1 |          |
-| **Alarmes**                     | Criar sistema de cadastro de lembretes        | [#27](https://github.com/ES2-UFPI/DiabeticHealth/issues/27) | 2 |          |
-|                                   | Implementar notificações de lembretes para medicamentos | [#28](https://github.com/ES2-UFPI/DiabeticHealth/issues/28) | 3 |          |
-|                                   | Implementar notificações de lembretes para medir glicemia | [#29](https://github.com/ES2-UFPI/DiabeticHealth/issues/29) | 3 |          |
-| **Registro de Pressão**           | Criar tela para registro de pressão arterial | [#30](https://github.com/ES2-UFPI/DiabeticHealth/issues/30) | 2 |          |
-|                                   | Validar e salvar dados de pressão arterial no banco | [#31](https://github.com/ES2-UFPI/DiabeticHealth/issues/31) | 2 |          |
-| **Histórico Médico**              | Criar funcionalidade para salvar histórico médico | [#32](https://github.com/ES2-UFPI/DiabeticHealth/issues/32) | 2 |          |
-|                                   | Acesso a exames armazenados        | [#33](https://github.com/ES2-UFPI/DiabeticHealth/issues/33) | 1 |          |
-| **Login**                         | Criar tela de login                           | [#34](https://github.com/ES2-UFPI/DiabeticHealth/issues/34) | 2 |          |
-|                                   | Implementar autenticação segura               | [#35](https://github.com/ES2-UFPI/DiabeticHealth/issues/35) | 3 |          |
+| **Histórico de Glicemia**         | Coletar dados a partir da interface gráfica | [#3](https://github.com/ES2-UFPI/DiabeticHealth/issues/3) | 1 |    ❌      |
+|                                   | Armazenar histórico   | [#5](https://github.com/ES2-UFPI/DiabeticHealth/issues/5) | 1 |    ✅      |
+| **Alarmes**                     | Criar sistema de cadastro de lembretes        | [#27](https://github.com/ES2-UFPI/DiabeticHealth/issues/27) | 2 |    ✅      |
+|                                   | Implementar notificações de lembretes para medicamentos | [#28](https://github.com/ES2-UFPI/DiabeticHealth/issues/28) | 3 |    ✅      |
+|                                   | Implementar notificações de lembretes para medir glicemia | [#29](https://github.com/ES2-UFPI/DiabeticHealth/issues/29) | 3 |    ✅      |
+| **Registro de Pressão**           | Criar tela para registro de pressão arterial | [#30](https://github.com/ES2-UFPI/DiabeticHealth/issues/30) | 2 |    ✅      |
+|                                   | Validar e salvar dados de pressão arterial no banco | [#31](https://github.com/ES2-UFPI/DiabeticHealth/issues/31) | 2 |    ❌      |
+| **Histórico Médico**              | Criar funcionalidade para salvar histórico médico | [#32](https://github.com/ES2-UFPI/DiabeticHealth/issues/32) | 2 |    ✅      |
+|                                   | Acesso a exames armazenados        | [#33](https://github.com/ES2-UFPI/DiabeticHealth/issues/33) | 1 |    ❌      |
+| **Login**                         | Criar tela de login                           | [#34](https://github.com/ES2-UFPI/DiabeticHealth/issues/34) | 2 |    ✅      |
+|                                   | Implementar autenticação segura               | [#35](https://github.com/ES2-UFPI/DiabeticHealth/issues/35) | 3 |    ❌      |
+
+
+## Avaliação da Iteração
+
+### Avaliação da Equipe
+
+| **Integrante**  | **Atividades Desenvolvidas**                                 | **Pontuação** |
+|-----------------|---------------------------------------------------------------|---------------|
+| Benjamim de Pinho Sabino   | Trabalhou no desenvolvimento das telas, realizou a implementação dos testes criados.      | 1          |
+| Caio Burton Alves Alencar Pereira  |  Trabalhou no Desenvolvimento das telas e integrações do banco de dados. | 1          |
+| Paulo Henrique Rodrigues de Araújo   |  Gerenciou os integrantes da equipe e Trabalhou no Desenvolvimento das telas | 1          |
+| Guilberth de Sousa Bruno       | Trabalhou na comunicação da aplicação com o servidor, implementou o envio do histórico médico para o servidor   | 1          |
+
+Observações:
+
+- Todos os membros contribuiram para o projeto segundo suas atribuições, estudando os conteúdos quando necessário e não houve dificuldades em fazer com que os membros trabalhassem. Não houve atribuição de tarefas que não fosse cumprida, apesar de não conseguirmos alcançar 100% o objetivo da interação (#3, #31, #33 e #35 pendentes).
+
+## Sprint Review
+
+### Planejado
+
+- Histórico de Glicemia: Criar gráfico para monitorar glicose, conectar ao banco e armazenar histórico de dados.
+- Alarmes: Criar sistema de cadastro de lembretes e notificações.
+- Registro de Pressão: Criar registro e visualização de valores da pressão arterial.
+- Histórico Médico: Possibilitar o armazenamento de históricos médicos na aplicação.
+- Login: Tela de login.
+
+### Implementado
+
+- Alarmes
+- Login
+- Histórico de glicemia
+- Registro de pressão
+
+## Sprint Retrospective
+
+### Problemas
+
+- Pouco domínio das tecnologias utilizadas.
+- Dificuldade na implementação dos testes.
+- Dificuldade na realização da integração contínua
+- Pouca integração do front-end com o back-end
+
+### Ações
+
+- Expandir o conhecimento sobre as tecnologias envolvidas no projeto.
+- Melhorar a implementação dos testes e integração contínua.
+- Coletar os dados diretamente por meio da interface gráfica.
+- Finalizar as issues em aberto.
