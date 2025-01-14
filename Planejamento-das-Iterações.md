@@ -151,7 +151,7 @@ Observações:
 - Coletar os dados diretamente por meio da interface gráfica.
 - Finalizar as issues em aberto.
 
-# 2ª Iteração
+# 3ª Iteração
 
 ## Informações da Sprint
 
