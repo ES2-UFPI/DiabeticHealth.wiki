@@ -165,7 +165,7 @@ Observações:
 
 ## História Planejada da Sprint
 
-| Backlog Item                          | Atividade                                                                                   | Issues | Pontos (Estimativa) | Conclusão |
+| Backlog Item                          | Atividade                                                                                   | Issues | Pontos | Conclusão |
 |---------------------------------------|---------------------------------------------------------------------------------------------|--------|---------------------|-----------|
 | **Histórico de Glicemia**             | Coletar dados a partir da interface gráfica                                                 | [#3](https://github.com/ES2-UFPI/DiabeticHealth/issues/3) | 1                   |           |
 |                                       | Implementar testes para a funcionalidade de coleta de dados de glicemia                     | N/A    | 1                   |           |
