@@ -166,13 +166,11 @@ Observações:
 ## História Planejada da Sprint
 
 | Backlog Item                          | Atividade                                             | Issues | Pontos | Conclusão |
-|---------------------------------------|-------------------------------------------------------|--------|--------|-----------|
-| **Histórico de Glicemia**             | Coletar dados a partir da interface gráfica           | [#3](https://github.com/ES2-UFPI/DiabeticHealth/issues/3) | 1 |           |
-| **Registro de Pressão**               | Validar e salvar dados de pressão arterial no banco   | [#31](https://github.com/ES2-UFPI/DiabeticHealth/issues/31) | 2 |           |
-| **Histórico Médico**                  | Acesso a exames armazenados                           | [#33](https://github.com/ES2-UFPI/DiabeticHealth/issues/33) | 1 |           |
-| **Login**                             | Implementar autenticação segura                       | [#35](https://github.com/ES2-UFPI/DiabeticHealth/issues/35) | 3 |           |
-| **Registro de Glicemia**              | Implementar funcionalidade para registrar valores dos aparelhos de glicemia | N/A    | 3 |           |
-| **Histórico Médico e Relatórios**     | Desenvolver funcionalidade para salvar e acessar histórico médico e relatórios de exames | N/A    | 3 |           |
-| **Localização de Médicos**            | Implementar funcionalidade para listar e filtrar médicos próximos | N/A    | 3 |           |
-| **Chatbot de Suporte**                | Integrar chatbot para suporte personalizado aos usuários | N/A    | 3 |           |
-| **Lembretes Personalizados de Saúde** | Desenvolver sistema de lembretes personalizados com dicas de saúde | N/A    | 3 |           |
+|---------------------------------------|-------------------------------------------------------|--------|---------------------|-----------|
+| **Histórico de Glicemia**             | Coletar dados a partir da interface gráfica           | [#3](https://github.com/ES2-UFPI/DiabeticHealth/issues/3) | 1                   |           |
+| **Registro de Pressão**               | Validar e salvar dados de pressão arterial no banco   | [#31](https://github.com/ES2-UFPI/DiabeticHealth/issues/31) | 2                   |           |
+| **Histórico Médico**                  | Acesso a exames armazenados                           | [#33](https://github.com/ES2-UFPI/DiabeticHealth/issues/33) | 1                   |           |
+| **Login**                             | Implementar autenticação segura                       | [#35](https://github.com/ES2-UFPI/DiabeticHealth/issues/35) | 3                   |           |
+| **Registro de Glicemia**              | Implementar funcionalidade para registrar valores dos aparelhos de glicemia | N/A    | 3                   |           |
+| **Histórico Médico e Relatórios**     | Desenvolver funcionalidade para salvar e acessar histórico médico e relatórios de exames | N/A    | 5                   |           |
+| **Lembretes Personalizados de Saúde** | Desenvolver sistema de lembretes personalizados com dicas de saúde | N/A    | 5                   |           |
