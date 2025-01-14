@@ -150,3 +150,15 @@ Observações:
 - Melhorar a implementação dos testes e integração contínua.
 - Coletar os dados diretamente por meio da interface gráfica.
 - Finalizar as issues em aberto.
+
+# 2ª Iteração
+
+## Informações da Sprint
+
+| Detalhe           | Informação         |
+|-------------------|--------------------|
+| Data de Início    | 14/01/2025         |
+| Data de Término   | 21/01/2025         |
+| Total de Pontos   | 22                 |
+| Duração           | 7 dias            |
+| Líder             | [Caio](hhttps://github.com/CaioBurton)     |
