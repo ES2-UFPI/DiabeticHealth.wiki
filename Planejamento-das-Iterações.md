@@ -159,7 +159,7 @@ Observações:
 |-------------------|--------------------|
 | Data de Início    | 14/01/2025         |
 | Data de Término   | 21/01/2025         |
-| Total de Pontos   | 20                 |
+| Total de Pontos   | 22                 |
 | Duração           | 7 dias            |
 | Líder             | [Caio](https://github.com/CaioBurton)     |
 
