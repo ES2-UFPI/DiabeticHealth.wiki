@@ -168,7 +168,7 @@ Observações:
 | Backlog Item                          | Atividade                                                                                   | Issues | Pontos | Conclusão |
 |---------------------------------------|---------------------------------------------------------------------------------------------|--------|---------------------|-----------|
 | **Histórico de Glicemia**             | Coletar dados a partir da interface gráfica                                                 | [#3](https://github.com/ES2-UFPI/DiabeticHealth/issues/3) | 1                   |           |
-|                                       | Testar a funcionalidade de coleta de dados de glicemia                     | [#46] (https://github.com/ES2-UFPI/DiabeticHealth/issues/46)    | 1                   |           |
+|                                       | Testar a funcionalidade de coleta de dados de glicemia                     | [#46](https://github.com/ES2-UFPI/DiabeticHealth/issues/46)    | 1                   |           |
 | **Registro de Pressão**               | Validar e salvar dados de pressão arterial no banco                                         | [#31](https://github.com/ES2-UFPI/DiabeticHealth/issues/31) | 2                   |           |
 |                                       | Testar a funcionalidade de registro de pressão arterial                    | N/A    | 1                   |           |
 | **Histórico Médico**                  | Acesso a exames armazenados                                                                 | [#33](https://github.com/ES2-UFPI/DiabeticHealth/issues/33) | 1                   |           |
