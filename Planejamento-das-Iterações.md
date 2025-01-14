@@ -171,9 +171,3 @@ Observações:
 | **Registro de Pressão**           | Validar e salvar dados de pressão arterial no banco | [#31](https://github.com/ES2-UFPI/DiabeticHealth/issues/31) | 2 |    ❌      |
 | **Histórico Médico**              | Acesso a exames armazenados                   | [#33](https://github.com/ES2-UFPI/DiabeticHealth/issues/33) | 1 |    ❌      |
 | **Login**                         | Implementar autenticação segura               | [#35](https://github.com/ES2-UFPI/DiabeticHealth/issues/35) | 3 |    ❌      |
-| **Correções de Bugs**             | Resolver bugs identificados na 2ª iteração    | N/A    | 3 |    ❌      |
-| **Aprimoramento da Interface**    | Melhorar a interface com base no feedback     | N/A    | 3 |    ❌      |
-| **Testes e Integração Contínua**  | Implementar testes unitários e configurar CI/CD | N/A    | 3 |    ❌      |
-| **Refatoração**                   | Refatorar código e aplicar padrões de design  | N/A    | 3 |    ❌      |
-| **Validações Finais**             | Realizar validações para assegurar a qualidade | N/A    | 3 |    ❌      |
-
