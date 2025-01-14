@@ -165,17 +165,16 @@ Observações:
 
 ## História Planejada da Sprint
 
-| Backlog Item                          | Atividade                                                                 | Issues | Pontos (Estimativa) | Conclusão |
-|---------------------------------------|---------------------------------------------------------------------------|--------|---------------------|-----------|
-| **Histórico de Glicemia**             | Coletar dados a partir da interface gráfica                               | [#3](https://github.com/ES2-UFPI/DiabeticHealth/issues/3) | 1                   |           |
-|                                       | Implementar testes para a funcionalidade de histórico de glicemia         | N/A    | 2                   |           |
-| **Registro de Pressão**               | Validar e salvar dados de pressão arterial no banco                       | [#31](https://github.com/ES2-UFPI/DiabeticHealth/issues/31) | 2                   |           |
-| **Histórico Médico**                  | Acesso a exames armazenados                                               | [#33](https://github.com/ES2-UFPI/DiabeticHealth/issues/33) | 1                   |           |
-| **Login**                             | Implementar autenticação segura                                           | [#35](https://github.com/ES2-UFPI/DiabeticHealth/issues/35) | 3                   |           |
-|                                       | Implementar testes para a funcionalidade de login seguro                  | N/A    | 2                   |           |
-| **Registro de Glicemia**              | Implementar funcionalidade para registrar valores dos aparelhos de glicemia | N/A    | 3                   |           |
-|                                       | Implementar testes para a funcionalidade de registro de glicemia          | N/A    | 2                   |           |
-| **Histórico Médico e Relatórios**     | Desenvolver funcionalidade para salvar e acessar histórico médico e relatórios de exames | N/A    | 5                   |           |
-|                                       | Implementar testes para a funcionalidade de histórico médico e relatórios | N/A    | 2                   |           |
-| **Lembretes Personalizados de Saúde** | Desenvolver sistema de lembretes personalizados com dicas de saúde        | N/A    | 5                   |           |
-
+| Backlog Item                          | Atividade                                                                                   | Issues | Pontos (Estimativa) | Conclusão |
+|---------------------------------------|---------------------------------------------------------------------------------------------|--------|---------------------|-----------|
+| **Histórico de Glicemia**             | Coletar dados a partir da interface gráfica                                                 | [#3](https://github.com/ES2-UFPI/DiabeticHealth/issues/3) | 1                   |           |
+|                                       | Implementar testes para a funcionalidade de coleta de dados de glicemia                     | N/A    | 1                   |           |
+| **Registro de Pressão**               | Validar e salvar dados de pressão arterial no banco                                         | [#31](https://github.com/ES2-UFPI/DiabeticHealth/issues/31) | 2                   |           |
+|                                       | Implementar testes para a funcionalidade de registro de pressão arterial                    | N/A    | 1                   |           |
+| **Histórico Médico**                  | Acesso a exames armazenados                                                                 | [#33](https://github.com/ES2-UFPI/DiabeticHealth/issues/33) | 1                   |           |
+|                                       | Implementar testes para a funcionalidade de acesso a exames armazenados                     | N/A    | 1                   |           |
+| **Login**                             | Implementar autenticação segura                                                             | [#35](https://github.com/ES2-UFPI/DiabeticHealth/issues/35) | 3                   |           |
+|                                       | Implementar testes para a funcionalidade de autenticação segura                             | N/A    | 1                   |           |
+| **Registro de Glicemia**              | Implementar funcionalidade para registrar valores dos aparelhos de glicemia                 | N/A    | 3                   |           |
+| **Histórico Médico e Relatórios**     | Desenvolver funcionalidade para salvar e acessar histórico médico e relatórios de exames     | N/A    | 5                   |           |
+| **Lembretes Personalizados de Saúde** | Desenvolver sistema de lembretes personalizados com dicas de saúde                          | N/A    | 5                   |           |
