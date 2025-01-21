@@ -230,3 +230,8 @@ Observações:
 | Caio        | [#73](https://github.com/ES2-UFPI/DiabeticHealth/pull/73/commits/2871b734c1020b5e0df320126b80d2b0682cd181) |
 | Guilberth        | [#75](https://github.com/ES2-UFPI/DiabeticHealth/pull/75/commits/180d662b486b98ae0252f9cf3c828873d2678411) |
 | Paulo          | [#60](https://github.com/ES2-UFPI/DiabeticHealth/pull/60/commits/6966dbfd69d5beec60dce974973e5716cedbe775) |
+
+### Padrões de Projeto Adotados:
+
+- Facade: Utilizado no código do Backend para comunicação da REST API a partir da biblioteca Django [#68](https://github.com/ES2-UFPI/DiabeticHealth/pull/68)
+- Container-Presenter: Utilizado na tela de AdicionarMedicamentos [#74](https://github.com/ES2-UFPI/DiabeticHealth/pull/74/commits/82345c1d1e1c5d2dd200cdafc6b99add179689be)
