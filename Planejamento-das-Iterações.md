@@ -167,14 +167,47 @@ Observações:
 
 | Backlog Item                          | Atividade                                                                                   | Issues | Pontos | Conclusão |
 |---------------------------------------|---------------------------------------------------------------------------------------------|--------|---------------------|-----------|
-| **Histórico de Glicemia**             | Coletar dados a partir da interface gráfica                                                 | [#3](https://github.com/ES2-UFPI/DiabeticHealth/issues/3) | 1                   |           |
-|                                       | Testar a funcionalidade de coleta de dados de glicemia                     | [#46](https://github.com/ES2-UFPI/DiabeticHealth/issues/46)    | 1                   |           |
+| **Histórico de Glicemia**             | Coletar dados a partir da interface gráfica                                                 | [#3](https://github.com/ES2-UFPI/DiabeticHealth/issues/3) | 1                   |     ✅      |
 | **Registro de Pressão**               | Validar e salvar dados de pressão arterial no banco                                         | [#31](https://github.com/ES2-UFPI/DiabeticHealth/issues/31) | 2                   |           |
-|                                       | Testar a funcionalidade de registro de pressão arterial                    | [#47](https://github.com/ES2-UFPI/DiabeticHealth/issues/47)    | 1                   |           |
+|                                       | Testar a funcionalidade de registro de pressão arterial                    | [#47](https://github.com/ES2-UFPI/DiabeticHealth/issues/47)    | 1                   |     ✅      |
 | **Histórico Médico**                  | Acesso a exames armazenados                                                                 | [#33](https://github.com/ES2-UFPI/DiabeticHealth/issues/33) | 1                   |           |
 |                                       | Testar a funcionalidade de acesso a exames armazenados                     | [#49](https://github.com/ES2-UFPI/DiabeticHealth/issues/49)    | 1                   |           |
-| **Login**                             | Implementar autenticação segura                                                             | [#35](https://github.com/ES2-UFPI/DiabeticHealth/issues/35) | 3                   |           |
-|                                       | Testar a funcionalidade de autenticação segura                             | [#51](https://github.com/ES2-UFPI/DiabeticHealth/issues/51)    | 1                   |           |
-| **Registro de Glicemia**              | Registrar valores dos aparelhos de glicemia                 | [#52](https://github.com/ES2-UFPI/DiabeticHealth/issues/52)    | 3                   |           |
-| **Histórico Médico e Relatórios**     | Salvar e acessar histórico médico e relatórios de exames     | [#54](https://github.com/ES2-UFPI/DiabeticHealth/issues/54)    | 5                   |           |
-| **Lembretes Personalizados de Saúde** | Desenvolver sistema de lembretes personalizados com dicas de saúde                          | [#55](https://github.com/ES2-UFPI/DiabeticHealth/issues/55)    | 5                   |           |
+| **Login**                             | Implementar autenticação segura                                                             | [#35](https://github.com/ES2-UFPI/DiabeticHealth/issues/35) | 3                   |     ❌      |
+|                                       | Testar a funcionalidade de autenticação segura                             | [#51](https://github.com/ES2-UFPI/DiabeticHealth/issues/51)    | 1                   |     ❌      |
+| **Registro de Glicemia**              | Salvar e acessar histórico médico e relatórios de exames     | [#54](https://github.com/ES2-UFPI/DiabeticHealth/issues/54)    | 5                   |           |
+| **Lembretes Personalizados de Saúde** | Desenvolver sistema de lembretes personalizados com dicas de saúde                          | [#55](https://github.com/ES2-UFPI/DiabeticHealth/issues/55)    | 5                   |    ✅       |
+## Avaliação da Iteração
+
+### Avaliação da Equipe
+
+| **Integrante**  | **Atividades Desenvolvidas**                                 | **Pontuação** |
+|-----------------|---------------------------------------------------------------|---------------|
+| Benjamim de Pinho Sabino   | Trabalhou no desenvolvimento das telas, realizou a implementação dos testes criados.      | 1          |
+| Caio Burton Alves Alencar Pereira  |  Trabalhou no Desenvolvimento das telas e integrações do banco de dados. | 1          |
+| Paulo Henrique Rodrigues de Araújo   |  Gerenciou os integrantes da equipe e Trabalhou no Desenvolvimento das telas | 1          |
+| Guilberth de Sousa Bruno       | Trabalhou na comunicação da aplicação com o servidor, implementou o envio do histórico médico para o servidor   | 1          |
+
+Observações:
+
+- apesar de não conseguirmos alcançar 100% do objetivo da sprint, todos os membros contribuíram para o projeto segundo suas atribuições, estudando os conteúdos quando necessário e não houve dificuldades em fazer com que os membros trabalhassem.
+
+## Sprint Review
+
+### Planejado
+
+- Implementação de testes
+- Integração com banco de dados
+- Refatoramento do código
+
+### Implementado
+
+- Testes
+- Refatoração de Código
+- Integração Backend e frontend
+
+## Sprint Retrospective
+
+### Problemas
+
+- Pouca implementação de novas funcionalidades.
+- Dificuldade na integração com banco de dados
