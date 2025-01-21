@@ -212,3 +212,21 @@ Observações:
 - Pouca implementação de novas funcionalidades.
 - Dificuldade na integração com banco de dados
 - Dificuldade na integração do backend com o frontend (conflito de versões)
+
+### Implementação de Testes
+
+| Nome         | Link                          |
+|--------------|--------------------------------|
+| Benjamim         | [#70](https://github.com/ES2-UFPI/DiabeticHealth/pull/70) |
+| Caio        | [#73](https://github.com/ES2-UFPI/DiabeticHealth/pull/73/commits/2871b734c1020b5e0df320126b80d2b0682cd181) |
+| Guilberth        | [#75](https://github.com/ES2-UFPI/DiabeticHealth/pull/75/commits/9560ab7a985a895d30a7f4c89351c2f6e02e7257) |
+| Paulo          | [#64](https://github.com/ES2-UFPI/DiabeticHealth/pull/64) |
+
+### Refatoração
+
+| Nome         | Link                          |
+|--------------|--------------------------------|
+| Benjamim         |  |
+| Caio        | [#73](https://github.com/ES2-UFPI/DiabeticHealth/pull/73/commits/2871b734c1020b5e0df320126b80d2b0682cd181) |
+| Guilberth        | [#75](https://github.com/ES2-UFPI/DiabeticHealth/pull/75/commits/180d662b486b98ae0252f9cf3c828873d2678411) |
+| Paulo          | [#60](https://github.com/ES2-UFPI/DiabeticHealth/pull/60/commits/6966dbfd69d5beec60dce974973e5716cedbe775) |
