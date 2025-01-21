@@ -168,13 +168,13 @@ Observações:
 | Backlog Item                          | Atividade                                                                                   | Issues | Pontos | Conclusão |
 |---------------------------------------|---------------------------------------------------------------------------------------------|--------|---------------------|-----------|
 | **Histórico de Glicemia**             | Coletar dados a partir da interface gráfica                                                 | [#3](https://github.com/ES2-UFPI/DiabeticHealth/issues/3) | 1                   |     ✅      |
-| **Registro de Pressão**               | Validar e salvar dados de pressão arterial no banco                                         | [#31](https://github.com/ES2-UFPI/DiabeticHealth/issues/31) | 2                   |           |
+| **Registro de Pressão**               | Validar e salvar dados de pressão arterial no banco                                         | [#31](https://github.com/ES2-UFPI/DiabeticHealth/issues/31) | 2                   |     ✅      |
 |                                       | Testar a funcionalidade de registro de pressão arterial                    | [#47](https://github.com/ES2-UFPI/DiabeticHealth/issues/47)    | 1                   |     ✅      |
-| **Histórico Médico**                  | Acesso a exames armazenados                                                                 | [#33](https://github.com/ES2-UFPI/DiabeticHealth/issues/33) | 1                   |           |
-|                                       | Testar a funcionalidade de acesso a exames armazenados                     | [#49](https://github.com/ES2-UFPI/DiabeticHealth/issues/49)    | 1                   |           |
+| **Histórico Médico**                  | Acesso a exames armazenados                                                                 | [#33](https://github.com/ES2-UFPI/DiabeticHealth/issues/33) | 1                   |     ❌      |
+|                                       | Testar a funcionalidade de acesso a exames armazenados                     | [#49](https://github.com/ES2-UFPI/DiabeticHealth/issues/49)    | 1                   |      ❌     |
 | **Login**                             | Implementar autenticação segura                                                             | [#35](https://github.com/ES2-UFPI/DiabeticHealth/issues/35) | 3                   |     ❌      |
 |                                       | Testar a funcionalidade de autenticação segura                             | [#51](https://github.com/ES2-UFPI/DiabeticHealth/issues/51)    | 1                   |     ❌      |
-| **Registro de Glicemia**              | Salvar e acessar histórico médico e relatórios de exames     | [#54](https://github.com/ES2-UFPI/DiabeticHealth/issues/54)    | 5                   |           |
+| **Registro de Glicemia**              | Salvar e acessar histórico médico e relatórios de exames     | [#54](https://github.com/ES2-UFPI/DiabeticHealth/issues/54)    | 5                   |      ❌     |
 | **Lembretes Personalizados de Saúde** | Desenvolver sistema de lembretes personalizados com dicas de saúde                          | [#55](https://github.com/ES2-UFPI/DiabeticHealth/issues/55)    | 5                   |    ✅       |
 ## Avaliação da Iteração
 
@@ -203,7 +203,7 @@ Observações:
 
 - Testes
 - Refatoração de Código
-- Integração Backend e frontend
+- Integração contínua
 
 ## Sprint Retrospective
 
@@ -211,3 +211,4 @@ Observações:
 
 - Pouca implementação de novas funcionalidades.
 - Dificuldade na integração com banco de dados
+- Dificuldade na integração do backend com o frontend (conflito de versões)
